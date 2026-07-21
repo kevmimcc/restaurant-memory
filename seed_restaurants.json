@@ -1,0 +1,696 @@
+{
+  "restaurants": [
+    {
+      "key": "en-familia",
+      "canonical_name": "En Familia",
+      "status": "unknown",
+      "category": "mexican",
+      "notes": "Seeded from Kevin's restaurant list.",
+      "source_confidence": "medium",
+      "aliases": [
+        { "name": "En familia" }
+      ]
+    },
+    {
+      "key": "the-ranch",
+      "canonical_name": "The Ranch",
+      "status": "liked",
+      "category": "steakhouse",
+      "notes": "Appeared multiple times as Ranch / The Ranch.",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Ranch" }
+      ],
+      "tags": ["repeat-mention"]
+    },
+    {
+      "key": "fogo-de-chao",
+      "canonical_name": "Fogo de Chão",
+      "status": "liked",
+      "category": "brazilian-steakhouse",
+      "notes": "Appeared multiple times.",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Fogo de chao" }
+      ],
+      "tags": ["repeat-mention"]
+    },
+    {
+      "key": "wood-ranch",
+      "canonical_name": "Wood Ranch",
+      "status": "liked",
+      "category": "bbq",
+      "notes": "Often referenced for tri-tip.",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Tritip Wood Ranch", "notes": "Raw phrasing from list." }
+      ],
+      "saved_dishes": [
+        { "item_name": "Tri-tip", "dish_type": "entree", "recommendation_strength": "favorite" }
+      ]
+    },
+    {
+      "key": "cheesecake-factory",
+      "canonical_name": "The Cheesecake Factory",
+      "status": "liked",
+      "category": "american",
+      "notes": "Specific pasta called out.",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Cheesecake Factory" }
+      ],
+      "saved_dishes": [
+        { "item_name": "Louisiana Chicken Pasta", "dish_type": "entree", "recommendation_strength": "favorite" }
+      ]
+    },
+    {
+      "key": "orange-county-mining-company",
+      "canonical_name": "Orange County Mining Company",
+      "status": "liked",
+      "category": "american-steakhouse",
+      "notes": "Listed as both OC Mining Company and Orange County Mining Company.",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "OC mining company" },
+        { "name": "Orange County Mining Company" }
+      ]
+    },
+    {
+      "key": "texas-roadhouse",
+      "canonical_name": "Texas Roadhouse",
+      "status": "liked",
+      "category": "steakhouse",
+      "notes": "Multiple city-specific locations mentioned.",
+      "source_confidence": "high",
+      "locations": [
+        { "city": "Corona", "label": "Corona" },
+        { "city": "Rialto", "label": "Rialto" },
+        { "city": "Oceanside", "label": "Oceanside" }
+      ],
+      "saved_dishes": [
+        { "item_name": "Buns", "dish_type": "side", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "masala-craft",
+      "canonical_name": "Masala Craft",
+      "status": "unknown",
+      "category": "indian",
+      "notes": "Seeded from list.",
+      "source_confidence": "medium"
+    },
+    {
+      "key": "smoke-queen",
+      "canonical_name": "Smoke Queen",
+      "status": "liked",
+      "category": "bbq",
+      "notes": "Specific item noted.",
+      "source_confidence": "medium",
+      "saved_dishes": [
+        { "item_name": "Pork belly", "dish_type": "entree", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "hickory-and-spice",
+      "canonical_name": "Hickory and Spice",
+      "status": "liked",
+      "category": "bbq",
+      "notes": "Specific item noted.",
+      "source_confidence": "medium",
+      "saved_dishes": [
+        { "item_name": "Beef rib", "dish_type": "entree", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "imperial-burger",
+      "canonical_name": "Imperial Burger",
+      "status": "liked",
+      "category": "burger",
+      "notes": "IG note preserved for follow-up.",
+      "source_confidence": "medium",
+      "saved_dishes": [
+        { "item_name": "Chili cheese fries", "dish_type": "side", "recommendation_strength": "liked", "notes": "IG note in source list." }
+      ]
+    },
+    {
+      "key": "swing-inn-cafe-bbq",
+      "canonical_name": "Swing Inn Cafe & BBQ",
+      "status": "unknown",
+      "category": "bbq-breakfast",
+      "notes": "Likely the Temecula restaurant Kevin meant. Official site says it is in Old Town Temecula; best-known celebrity ownership match is Dean Norris from Breaking Bad.",
+      "source_confidence": "medium",
+      "locations": [
+        {
+          "city": "Temecula",
+          "label": "Old Town Temecula",
+          "is_primary": true,
+          "notes": "Candidate resolved from Kevin's note: 'Temecula. Breaking bad guy'."
+        }
+      ],
+      "tags": ["resolved-from-note"]
+    },
+    {
+      "key": "the-hat",
+      "canonical_name": "The Hat",
+      "status": "liked",
+      "category": "burgers-and-pastrami",
+      "notes": "Appeared multiple times.",
+      "source_confidence": "high",
+      "tags": ["repeat-mention"]
+    },
+    {
+      "key": "raising-canes",
+      "canonical_name": "Raising Cane's",
+      "status": "liked",
+      "category": "fast-food-chicken",
+      "notes": "Appeared as Canes and Raisin Cains.",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Canes" },
+        { "name": "Raisin Cains", "notes": "Typo preserved from source list." }
+      ],
+      "tags": ["repeat-mention"]
+    },
+    {
+      "key": "cali-tacos",
+      "canonical_name": "Cali Tacos",
+      "status": "liked",
+      "category": "mexican",
+      "notes": "Specific item noted.",
+      "source_confidence": "high",
+      "saved_dishes": [
+        { "item_name": "Shrimp fries", "dish_type": "side", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "sgt-pepperonis",
+      "canonical_name": "Sgt. Pepperoni's",
+      "status": "liked",
+      "category": "pizza",
+      "notes": "Appeared multiple times.",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Sgt Peperonis", "notes": "Raw spelling from list." },
+        { "name": "Sgt pepperonis" }
+      ]
+    },
+    {
+      "key": "chubby-cattle",
+      "canonical_name": "Chubby Cattle",
+      "status": "unknown",
+      "category": "hot-pot-or-kbbq",
+      "notes": "Listed as Chubby and Chubby Cattle.",
+      "source_confidence": "medium",
+      "aliases": [
+        { "name": "Chubby" }
+      ]
+    },
+    {
+      "key": "mdk",
+      "canonical_name": "MDK",
+      "status": "unknown",
+      "category": "unknown",
+      "notes": "Raw source said 'mdk pork dumplings'; restaurant identity may need cleanup.",
+      "source_confidence": "low",
+      "saved_dishes": [
+        { "item_name": "Pork dumplings", "dish_type": "appetizer", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "super-mex",
+      "canonical_name": "Super Mex",
+      "status": "liked",
+      "category": "mexican",
+      "source_confidence": "high"
+    },
+    {
+      "key": "wingstop",
+      "canonical_name": "Wingstop",
+      "status": "liked",
+      "category": "wings",
+      "notes": "Specific flavor noted.",
+      "source_confidence": "high",
+      "saved_dishes": [
+        { "item_name": "Hot Honey", "dish_type": "flavor", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "mongolian-bbq",
+      "canonical_name": "Mongolian BBQ",
+      "status": "unknown",
+      "category": "mongolian-bbq",
+      "notes": "Generic entry; specific restaurant still unknown.",
+      "source_confidence": "low"
+    },
+    {
+      "key": "sizzler",
+      "canonical_name": "Sizzler",
+      "status": "unknown",
+      "category": "steakhouse-chain",
+      "supports_dine_in": 1,
+      "good_for_dinner": 1,
+      "good_for_groups": 1,
+      "assistant_tips": "At least one recent Bellflower visit was a pleasant surprise: the steak in the Classic Trio was unexpectedly strong.",
+      "recommended_order": "If you end up at Sizzler again, try the steak that comes with the Classic Trio.",
+      "source_confidence": "medium",
+      "locations": [
+        {
+          "city": "Bellflower",
+          "label": "Bellflower",
+          "notes": "Added from Kevin follow-up note; exact address still needed."
+        }
+      ],
+      "saved_dishes": [
+        {
+          "item_name": "Steak (Classic Trio)",
+          "dish_type": "entree",
+          "recommendation_strength": "liked",
+          "notes": "Surprisingly great on a recent Bellflower visit; worth reordering."
+        }
+      ],
+      "visits": [
+        {
+          "visited_on": "2026-07-20",
+          "location": "Bellflower",
+          "meal_period": "dinner",
+          "rating": 8,
+          "notes": "Logged after the fact; exact date may be approximate. Bellflower Sizzler visit: the steak that came with the Classic Trio was surprisingly great and worth trying again.",
+          "items": [
+            {
+              "item_name": "Steak (Classic Trio)",
+              "rating": 8,
+              "notes": "Surprisingly great. Recommend to future self."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "korean-bbq-generic",
+      "canonical_name": "Korean BBQ",
+      "status": "unknown",
+      "category": "kbbq",
+      "notes": "Generic category entry; specific restaurant still unknown.",
+      "source_confidence": "low"
+    },
+    {
+      "key": "tacos-los-cholos",
+      "canonical_name": "Tacos Los Cholos",
+      "status": "liked",
+      "category": "mexican",
+      "notes": "Appeared as Tacos Los cholos and Cholos.",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Cholos" }
+      ]
+    },
+    {
+      "key": "texas-de-brazil",
+      "canonical_name": "Texas de Brazil",
+      "status": "unknown",
+      "category": "brazilian-steakhouse",
+      "source_confidence": "high"
+    },
+    {
+      "key": "red-robin",
+      "canonical_name": "Red Robin",
+      "status": "unknown",
+      "category": "burger",
+      "source_confidence": "high"
+    },
+    {
+      "key": "sushi-generic",
+      "canonical_name": "Sushi",
+      "status": "unknown",
+      "category": "sushi",
+      "notes": "Generic category entry; specific restaurant still unknown.",
+      "source_confidence": "low"
+    },
+    {
+      "key": "cowgirls",
+      "canonical_name": "Cowgirls",
+      "status": "unknown",
+      "category": "unknown",
+      "notes": "Restaurant identity may need cleanup.",
+      "source_confidence": "low"
+    },
+    {
+      "key": "hironori",
+      "canonical_name": "HiroNori Craft Ramen",
+      "status": "liked",
+      "category": "ramen",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Hiro Nori" }
+      ]
+    },
+    {
+      "key": "gyu-kaku",
+      "canonical_name": "Gyu-Kaku",
+      "status": "liked",
+      "category": "japanese-bbq",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Gayu Kaku", "notes": "Typo preserved from source list." }
+      ]
+    },
+    {
+      "key": "marris-pizza-and-pasta",
+      "canonical_name": "Marri's Pizza & Pasta",
+      "status": "liked",
+      "category": "pizza-italian",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Marris Pizza and Pasta" }
+      ]
+    },
+    {
+      "key": "haute-cakes-caffe",
+      "canonical_name": "Haute Cakes Caffe",
+      "status": "unknown",
+      "category": "brunch-cafe",
+      "source_confidence": "high"
+    },
+    {
+      "key": "firehouse-italian",
+      "canonical_name": "Firehouse Italian",
+      "status": "unknown",
+      "category": "unknown",
+      "notes": "May be a standalone place or a saved sandwich shorthand; kept for now.",
+      "source_confidence": "low"
+    },
+    {
+      "key": "olive-garden",
+      "canonical_name": "Olive Garden",
+      "status": "liked",
+      "category": "italian-chain",
+      "notes": "Pasta specifically mentioned.",
+      "source_confidence": "high",
+      "saved_dishes": [
+        { "item_name": "Pasta", "dish_type": "entree", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "lazy-dog",
+      "canonical_name": "Lazy Dog",
+      "status": "liked",
+      "category": "american",
+      "source_confidence": "high"
+    },
+    {
+      "key": "orange-roll",
+      "canonical_name": "Orange Roll",
+      "status": "unknown",
+      "category": "unknown",
+      "notes": "Could be a dish or a restaurant; preserved as a restaurant candidate for now.",
+      "source_confidence": "low"
+    },
+    {
+      "key": "stonefire-grill",
+      "canonical_name": "Stonefire Grill",
+      "status": "liked",
+      "category": "american-grill",
+      "source_confidence": "high"
+    },
+    {
+      "key": "el-toro-bravo-tortilleria",
+      "canonical_name": "El Toro Bravo Tortilleria",
+      "status": "liked",
+      "category": "mexican",
+      "source_confidence": "high"
+    },
+    {
+      "key": "lawrys-prime-rib",
+      "canonical_name": "Lawry's The Prime Rib",
+      "status": "liked",
+      "category": "steakhouse",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Lawrys Prime Rib" }
+      ]
+    },
+    {
+      "key": "tommys",
+      "canonical_name": "Tommy's",
+      "status": "liked",
+      "category": "burgers-chili",
+      "source_confidence": "medium"
+    },
+    {
+      "key": "northwoods-inn",
+      "canonical_name": "North Woods Inn",
+      "status": "liked",
+      "category": "steakhouse",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Northwoods Inn" }
+      ]
+    },
+    {
+      "key": "china-bowl-and-young-hawaiian",
+      "canonical_name": "China Bowl and Young Hawaiian",
+      "status": "unknown",
+      "category": "asian-hawaiian",
+      "notes": "Could be one combined place name or two separate places; needs cleanup.",
+      "source_confidence": "low"
+    },
+    {
+      "key": "angelos",
+      "canonical_name": "Angelo's",
+      "status": "liked",
+      "category": "burgers-and-mexican",
+      "notes": "Multiple item notes preserved; exact location may matter later.",
+      "source_confidence": "medium",
+      "saved_dishes": [
+        { "item_name": "Carne asada fries", "dish_type": "entree", "recommendation_strength": "liked" },
+        { "item_name": "Burger and fries", "dish_type": "combo", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "chick-fil-a",
+      "canonical_name": "Chick-fil-A",
+      "status": "liked",
+      "category": "fast-food-chicken",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Chik Fil A", "notes": "Raw spelling from source list." }
+      ]
+    },
+    {
+      "key": "arbys",
+      "canonical_name": "Arby's",
+      "status": "liked",
+      "category": "fast-food-sandwiches",
+      "source_confidence": "high",
+      "saved_dishes": [
+        { "item_name": "Meat Mountain", "dish_type": "sandwich", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "in-n-out",
+      "canonical_name": "In-N-Out Burger",
+      "status": "liked",
+      "category": "burger",
+      "notes": "Kevin specifically noted the UCI location as the best.",
+      "source_confidence": "high",
+      "locations": [
+        {
+          "label": "UCI location",
+          "area_note": "Kevin said this is the best one.",
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "key": "teds",
+      "canonical_name": "Ted's",
+      "status": "unknown",
+      "category": "unknown",
+      "notes": "Needs cleanup; exact restaurant not yet identified.",
+      "source_confidence": "low"
+    },
+    {
+      "key": "popeyes",
+      "canonical_name": "Popeyes",
+      "status": "liked",
+      "category": "fast-food-chicken",
+      "source_confidence": "high"
+    },
+    {
+      "key": "portos",
+      "canonical_name": "Porto's",
+      "status": "liked",
+      "category": "bakery-cuban",
+      "source_confidence": "high",
+      "saved_dishes": [
+        { "item_name": "Ham-n-Cheese Croissant", "dish_type": "bakery", "recommendation_strength": "favorite" },
+        { "item_name": "Potato Balls", "dish_type": "bakery", "recommendation_strength": "favorite" },
+        { "item_name": "Milk'n Berries Cake", "dish_type": "dessert", "recommendation_strength": "favorite" },
+        { "item_name": "Blueberry Muffin", "dish_type": "bakery", "recommendation_strength": "liked" },
+        { "item_name": "Cubano Sandwich", "dish_type": "sandwich", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "portillos",
+      "canonical_name": "Portillo's",
+      "status": "liked",
+      "category": "hot-dogs-and-italian-beef",
+      "notes": "Closing-time note preserved.",
+      "source_confidence": "high",
+      "locations": [
+        {
+          "label": "Unknown location",
+          "latest_known_close_time": "22:30",
+          "late_night_cutoff": "23:00",
+          "notes": "Source list said 10:30pm. Verify exact location/hours later."
+        }
+      ],
+      "saved_dishes": [
+        { "item_name": "Chicago Dog", "dish_type": "entree", "recommendation_strength": "liked" },
+        { "item_name": "Cake Shake", "dish_type": "dessert", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "shake-shack",
+      "canonical_name": "Shake Shack",
+      "status": "liked",
+      "category": "burger",
+      "source_confidence": "high"
+    },
+    {
+      "key": "craft-by-smoke-and-fire",
+      "canonical_name": "Craft by Smoke and Fire",
+      "status": "unknown",
+      "category": "bbq",
+      "notes": "Assumed from shorthand 'Craft'.",
+      "source_confidence": "medium",
+      "aliases": [
+        { "name": "Craft" }
+      ]
+    },
+    {
+      "key": "peters-gourmade",
+      "canonical_name": "Peter's Gourmade",
+      "status": "liked",
+      "category": "burgers",
+      "source_confidence": "high",
+      "aliases": [
+        { "name": "Peters Gourmade" }
+      ],
+      "saved_dishes": [
+        { "item_name": "ABC Burger", "dish_type": "burger", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "coco-ichibanya",
+      "canonical_name": "CoCo Ichibanya",
+      "status": "liked",
+      "category": "japanese-curry",
+      "source_confidence": "high"
+    },
+    {
+      "key": "farmer-boys",
+      "canonical_name": "Farmer Boys",
+      "status": "liked",
+      "category": "burger-and-breakfast-chain",
+      "source_confidence": "high"
+    },
+    {
+      "key": "red-lobster",
+      "canonical_name": "Red Lobster",
+      "status": "liked",
+      "category": "seafood",
+      "source_confidence": "high",
+      "saved_dishes": [
+        { "item_name": "AYCE Shrimp", "dish_type": "special", "recommendation_strength": "liked" }
+      ]
+    },
+    {
+      "key": "firehouse-subs",
+      "canonical_name": "Firehouse Subs",
+      "status": "liked",
+      "category": "sandwiches",
+      "source_confidence": "high"
+    }
+  ],
+  "raw_mentions": [
+    { "group_name": null, "raw_text": "En familia", "parsed_restaurant_name": "En Familia", "restaurant_key": "en-familia", "confidence": "medium" },
+    { "group_name": null, "raw_text": "Ranch", "parsed_restaurant_name": "The Ranch", "restaurant_key": "the-ranch", "confidence": "high" },
+    { "group_name": null, "raw_text": "Fogo de chao", "parsed_restaurant_name": "Fogo de Chão", "restaurant_key": "fogo-de-chao", "confidence": "high" },
+    { "group_name": null, "raw_text": "Tritip Wood Ranch", "parsed_restaurant_name": "Wood Ranch", "restaurant_key": "wood-ranch", "confidence": "high", "notes": "Tri-tip note preserved on dish." },
+    { "group_name": null, "raw_text": "Cheesecake Factory", "parsed_restaurant_name": "The Cheesecake Factory", "restaurant_key": "cheesecake-factory", "confidence": "high" },
+    { "group_name": null, "raw_text": "OC mining company", "parsed_restaurant_name": "Orange County Mining Company", "restaurant_key": "orange-county-mining-company", "confidence": "high" },
+    { "group_name": null, "raw_text": "Texas Roadhouse Corona, Rialto, Oceanside", "parsed_restaurant_name": "Texas Roadhouse", "restaurant_key": "texas-roadhouse", "confidence": "high" },
+    { "group_name": null, "raw_text": "Masala Craft", "parsed_restaurant_name": "Masala Craft", "restaurant_key": "masala-craft", "confidence": "high" },
+    { "group_name": null, "raw_text": "Smoke Queen. Pork belly", "parsed_restaurant_name": "Smoke Queen", "restaurant_key": "smoke-queen", "confidence": "high" },
+    { "group_name": null, "raw_text": "Hickory and Spice Beef rib", "parsed_restaurant_name": "Hickory and Spice", "restaurant_key": "hickory-and-spice", "confidence": "high" },
+    { "group_name": null, "raw_text": "Temecula. Breaking bad guy", "parsed_restaurant_name": "Swing Inn Cafe & BBQ", "restaurant_key": "swing-inn-cafe-bbq", "confidence": "medium", "notes": "Likely refers to Swing Inn Cafe & BBQ in Temecula, associated with Breaking Bad actor Dean Norris." },
+    { "group_name": null, "raw_text": "Imperial Burger Chili cheese fries. IG", "parsed_restaurant_name": "Imperial Burger", "restaurant_key": "imperial-burger", "confidence": "high" },
+    { "group_name": "Open late >11pm", "raw_text": "The Hat", "parsed_restaurant_name": "The Hat", "restaurant_key": "the-hat", "confidence": "high" },
+    { "group_name": "Open late >11pm", "raw_text": "Canes", "parsed_restaurant_name": "Raising Cane's", "restaurant_key": "raising-canes", "confidence": "high" },
+    { "group_name": "Open late >11pm", "raw_text": "Cali Tacos", "parsed_restaurant_name": "Cali Tacos", "restaurant_key": "cali-tacos", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Ranch", "parsed_restaurant_name": "The Ranch", "restaurant_key": "the-ranch", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Fogo", "parsed_restaurant_name": "Fogo de Chão", "restaurant_key": "fogo-de-chao", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Sgt Peperonis", "parsed_restaurant_name": "Sgt. Pepperoni's", "restaurant_key": "sgt-pepperonis", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "The Hat", "parsed_restaurant_name": "The Hat", "restaurant_key": "the-hat", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Chubby", "parsed_restaurant_name": "Chubby Cattle", "restaurant_key": "chubby-cattle", "confidence": "medium" },
+    { "group_name": "Fri", "raw_text": "mdk pork dumplings", "parsed_restaurant_name": "MDK", "restaurant_key": "mdk", "confidence": "low" },
+    { "group_name": "Fri", "raw_text": "Super mex", "parsed_restaurant_name": "Super Mex", "restaurant_key": "super-mex", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Canes", "parsed_restaurant_name": "Raising Cane's", "restaurant_key": "raising-canes", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Wingstop", "parsed_restaurant_name": "Wingstop", "restaurant_key": "wingstop", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "skjdhf", "parsed_restaurant_name": null, "confidence": "low", "notes": "Looks like placeholder or accidental text." },
+    { "group_name": "Fri", "raw_text": "Mongolian BBQ s", "parsed_restaurant_name": "Mongolian BBQ", "restaurant_key": "mongolian-bbq", "confidence": "medium" },
+    { "group_name": "Fri", "raw_text": "Sizzler - a", "parsed_restaurant_name": "Sizzler", "restaurant_key": "sizzler", "confidence": "medium" },
+    { "group_name": "Fri", "raw_text": "Korean BBQ -", "parsed_restaurant_name": "Korean BBQ", "restaurant_key": "korean-bbq-generic", "confidence": "medium" },
+    { "group_name": "Fri", "raw_text": "Chubby Cattle", "parsed_restaurant_name": "Chubby Cattle", "restaurant_key": "chubby-cattle", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Tacos Los cholos s", "parsed_restaurant_name": "Tacos Los Cholos", "restaurant_key": "tacos-los-cholos", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Texas De Brazil -", "parsed_restaurant_name": "Texas de Brazil", "restaurant_key": "texas-de-brazil", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Red Robin s", "parsed_restaurant_name": "Red Robin", "restaurant_key": "red-robin", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "sushi - s", "parsed_restaurant_name": "Sushi", "restaurant_key": "sushi-generic", "confidence": "low" },
+    { "group_name": "Fri", "raw_text": "Cowgirls s", "parsed_restaurant_name": "Cowgirls", "restaurant_key": "cowgirls", "confidence": "low" },
+    { "group_name": "Fri", "raw_text": "Hiro Nori", "parsed_restaurant_name": "HiroNori Craft Ramen", "restaurant_key": "hironori", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Gayu Kaku", "parsed_restaurant_name": "Gyu-Kaku", "restaurant_key": "gyu-kaku", "confidence": "high" },
+    { "group_name": "Fri", "raw_text": "Marris Pizza and Pasta", "parsed_restaurant_name": "Marri's Pizza & Pasta", "restaurant_key": "marris-pizza-and-pasta", "confidence": "high" },
+    { "group_name": null, "raw_text": "Wingstop hot honey", "parsed_restaurant_name": "Wingstop", "restaurant_key": "wingstop", "confidence": "high" },
+    { "group_name": null, "raw_text": "Arby’s meat mountain", "parsed_restaurant_name": "Arby's", "restaurant_key": "arbys", "confidence": "high" },
+    { "group_name": null, "raw_text": "Cholos", "parsed_restaurant_name": "Tacos Los Cholos", "restaurant_key": "tacos-los-cholos", "confidence": "high" },
+    { "group_name": null, "raw_text": "Sgt pepperonis", "parsed_restaurant_name": "Sgt. Pepperoni's", "restaurant_key": "sgt-pepperonis", "confidence": "high" },
+    { "group_name": null, "raw_text": "Haute Cakes Caffe", "parsed_restaurant_name": "Haute Cakes Caffe", "restaurant_key": "haute-cakes-caffe", "confidence": "high" },
+    { "group_name": null, "raw_text": "Firehouse Italian", "parsed_restaurant_name": "Firehouse Italian", "restaurant_key": "firehouse-italian", "confidence": "low" },
+    { "group_name": null, "raw_text": "Olive Garden pasta", "parsed_restaurant_name": "Olive Garden", "restaurant_key": "olive-garden", "confidence": "high" },
+    { "group_name": null, "raw_text": "Cheesecake Factory - Louisiana chicken pasta", "parsed_restaurant_name": "The Cheesecake Factory", "restaurant_key": "cheesecake-factory", "confidence": "high" },
+    { "group_name": null, "raw_text": "Lazy Dog", "parsed_restaurant_name": "Lazy Dog", "restaurant_key": "lazy-dog", "confidence": "high" },
+    { "group_name": null, "raw_text": "Orange Roll", "parsed_restaurant_name": "Orange Roll", "restaurant_key": "orange-roll", "confidence": "low" },
+    { "group_name": null, "raw_text": "Orange County Mining Company", "parsed_restaurant_name": "Orange County Mining Company", "restaurant_key": "orange-county-mining-company", "confidence": "high" },
+    { "group_name": null, "raw_text": "Texas Roadhouse - buns", "parsed_restaurant_name": "Texas Roadhouse", "restaurant_key": "texas-roadhouse", "confidence": "high" },
+    { "group_name": null, "raw_text": "Stonefire Grill", "parsed_restaurant_name": "Stonefire Grill", "restaurant_key": "stonefire-grill", "confidence": "high" },
+    { "group_name": null, "raw_text": "Wood Ranch- tritip", "parsed_restaurant_name": "Wood Ranch", "restaurant_key": "wood-ranch", "confidence": "high" },
+    { "group_name": null, "raw_text": "El Toro Bravo Tortilleria", "parsed_restaurant_name": "El Toro Bravo Tortilleria", "restaurant_key": "el-toro-bravo-tortilleria", "confidence": "high" },
+    { "group_name": null, "raw_text": "Lawrys Prime Rib", "parsed_restaurant_name": "Lawry's The Prime Rib", "restaurant_key": "lawrys-prime-rib", "confidence": "high" },
+    { "group_name": null, "raw_text": "Tommy’s", "parsed_restaurant_name": "Tommy's", "restaurant_key": "tommys", "confidence": "medium" },
+    { "group_name": null, "raw_text": "Northwoods Inn", "parsed_restaurant_name": "North Woods Inn", "restaurant_key": "northwoods-inn", "confidence": "high" },
+    { "group_name": null, "raw_text": "China Bowl and Young Hawaiian", "parsed_restaurant_name": "China Bowl and Young Hawaiian", "restaurant_key": "china-bowl-and-young-hawaiian", "confidence": "low" },
+    { "group_name": null, "raw_text": "Cali tacos shrimp fries", "parsed_restaurant_name": "Cali Tacos", "restaurant_key": "cali-tacos", "confidence": "high" },
+    { "group_name": null, "raw_text": "Pizza and wings", "parsed_restaurant_name": null, "confidence": "low", "notes": "Looks like a category or craving note, not a specific restaurant." },
+    { "group_name": null, "raw_text": "Angelos carne asada fries", "parsed_restaurant_name": "Angelo's", "restaurant_key": "angelos", "confidence": "medium" },
+    { "group_name": null, "raw_text": "Chik Fil A", "parsed_restaurant_name": "Chick-fil-A", "restaurant_key": "chick-fil-a", "confidence": "high" },
+    { "group_name": null, "raw_text": "Arby’s", "parsed_restaurant_name": "Arby's", "restaurant_key": "arbys", "confidence": "high" },
+    { "group_name": null, "raw_text": "Angelos burger and fries", "parsed_restaurant_name": "Angelo's", "restaurant_key": "angelos", "confidence": "medium" },
+    { "group_name": null, "raw_text": "Wings", "parsed_restaurant_name": null, "confidence": "low", "notes": "Looks like a category note, not a specific restaurant." },
+    { "group_name": null, "raw_text": "In N Out - UCI location is the best", "parsed_restaurant_name": "In-N-Out Burger", "restaurant_key": "in-n-out", "confidence": "high" },
+    { "group_name": null, "raw_text": "Raisin Cains", "parsed_restaurant_name": "Raising Cane's", "restaurant_key": "raising-canes", "confidence": "high" },
+    { "group_name": null, "raw_text": "Teds", "parsed_restaurant_name": "Ted's", "restaurant_key": "teds", "confidence": "low" },
+    { "group_name": null, "raw_text": "Popeyes", "parsed_restaurant_name": "Popeyes", "restaurant_key": "popeyes", "confidence": "high" },
+    { "group_name": null, "raw_text": "Portos - Ham-n-Cheese Croissant, Potato Balls, Milk n Berries cake, Blueberry muffin, Cubano sandwich", "parsed_restaurant_name": "Porto's", "restaurant_key": "portos", "confidence": "high" },
+    { "group_name": null, "raw_text": "Portillos (10:30pm) - Chicago dog, Cake Shake", "parsed_restaurant_name": "Portillo's", "restaurant_key": "portillos", "confidence": "high" },
+    { "group_name": null, "raw_text": "Shake Shack", "parsed_restaurant_name": "Shake Shack", "restaurant_key": "shake-shack", "confidence": "high" },
+    { "group_name": null, "raw_text": "Craft", "parsed_restaurant_name": "Craft by Smoke and Fire", "restaurant_key": "craft-by-smoke-and-fire", "confidence": "medium" },
+    { "group_name": null, "raw_text": "Peters Gourmade - ABC burger", "parsed_restaurant_name": "Peter's Gourmade", "restaurant_key": "peters-gourmade", "confidence": "high" },
+    { "group_name": null, "raw_text": "Coco Ichibanya", "parsed_restaurant_name": "CoCo Ichibanya", "restaurant_key": "coco-ichibanya", "confidence": "high" },
+    { "group_name": null, "raw_text": "Farmer Boys", "parsed_restaurant_name": "Farmer Boys", "restaurant_key": "farmer-boys", "confidence": "high" },
+    { "group_name": null, "raw_text": "The Ranch", "parsed_restaurant_name": "The Ranch", "restaurant_key": "the-ranch", "confidence": "high" },
+    { "group_name": null, "raw_text": "Red Lobster AYCE shrimp", "parsed_restaurant_name": "Red Lobster", "restaurant_key": "red-lobster", "confidence": "high" },
+    { "group_name": null, "raw_text": "Firehouse subs", "parsed_restaurant_name": "Firehouse Subs", "restaurant_key": "firehouse-subs", "confidence": "high" },
+    { "group_name": null, "raw_text": "Korean bbq", "parsed_restaurant_name": "Korean BBQ", "restaurant_key": "korean-bbq-generic", "confidence": "medium" }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Restaurant Knowledge API",
+    "version": "0.1.0",
+    "description": "AI-friendly and app-friendly API for restaurant preferences, recommendations, locations, hours, and visit logging."
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8787",
+      "description": "Local development"
+    }
+  ],
+  "paths": {
+    "/api/meta": {
+      "get": {
+        "summary": "Get server metadata",
+        "operationId": "getMeta",
+        "responses": {
+          "200": {
+            "description": "Server metadata"
+          }
+        }
+      }
+    },
+    "/api/restaurants": {
+      "get": {
+        "summary": "List and filter restaurants",
+        "operationId": "listRestaurants",
+        "parameters": [
+          { "name": "search", "in": "query", "schema": { "type": "string" } },
+          { "name": "status", "in": "query", "schema": { "type": "string", "enum": ["liked", "want_to_try", "unknown", "archived"] } },
+          { "name": "late_after", "in": "query", "schema": { "type": "string", "examples": ["23:00"] } },
+          { "name": "wants_hours", "in": "query", "schema": { "type": "string", "enum": ["1"] } },
+          { "name": "drive_through", "in": "query", "schema": { "type": "string", "enum": ["1"] } },
+          { "name": "occasion", "in": "query", "schema": { "type": "string", "enum": ["dinner", "late_night", "quick_bite", "groups"] } }
+        ],
+        "responses": {
+          "200": {
+            "description": "Restaurant list"
+          }
+        }
+      },
+      "post": {
+        "summary": "Create a restaurant",
+        "operationId": "createRestaurant",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRestaurantRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": { "description": "Restaurant created" }
+        }
+      }
+    },
+    "/api/restaurants/{restaurantId}": {
+      "get": {
+        "summary": "Get restaurant details",
+        "operationId": "getRestaurant",
+        "parameters": [
+          {
+            "name": "restaurantId",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer" }
+          }
+        ],
+        "responses": {
+          "200": { "description": "Restaurant detail" },
+          "404": { "description": "Not found" }
+        }
+      },
+      "patch": {
+        "summary": "Update restaurant guidance and decision fields",
+        "operationId": "updateRestaurant",
+        "parameters": [
+          {
+            "name": "restaurantId",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer" }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateRestaurantRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "Restaurant updated" }
+        }
+      }
+    },
+    "/api/restaurants/{restaurantId}/visits": {
+      "post": {
+        "summary": "Log a visit or meal",
+        "operationId": "createVisit",
+        "parameters": [
+          {
+            "name": "restaurantId",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer" }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateVisitRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": { "description": "Visit created" }
+        }
+      }
+    },
+    "/ai/instructions.json": {
+      "get": {
+        "summary": "Get AI-oriented usage guidance",
+        "operationId": "getAiInstructions",
+        "responses": {
+          "200": { "description": "Machine-readable AI usage instructions" }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CreateRestaurantRequest": {
+        "type": "object",
+        "required": ["canonical_name"],
+        "properties": {
+          "canonical_name": { "type": "string" },
+          "status": { "type": "string" },
+          "category": { "type": "string" },
+          "notes": { "type": "string" }
+        }
+      },
+      "UpdateRestaurantRequest": {
+        "type": "object",
+        "properties": {
+          "status": { "type": "string" },
+          "category": { "type": "string" },
+          "area_summary": { "type": "string" },
+          "wants_followup_hours": { "type": ["integer", "null"] },
+          "has_drive_through": { "type": ["integer", "null"] },
+          "supports_dine_in": { "type": ["integer", "null"] },
+          "supports_takeout": { "type": ["integer", "null"] },
+          "supports_delivery": { "type": ["integer", "null"] },
+          "good_for_dinner": { "type": ["integer", "null"] },
+          "good_for_late_night": { "type": ["integer", "null"] },
+          "good_for_quick_bite": { "type": ["integer", "null"] },
+          "good_for_groups": { "type": ["integer", "null"] },
+          "price_tier": { "type": ["string", "null"] },
+          "notes": { "type": ["string", "null"] },
+          "assistant_tips": { "type": ["string", "null"] },
+          "recommended_order": { "type": ["string", "null"] },
+          "avoid_order_notes": { "type": ["string", "null"] }
+        }
+      },
+      "CreateVisitRequest": {
+        "type": "object",
+        "required": ["visited_on"],
+        "properties": {
+          "visited_on": { "type": "string", "description": "ISO date like 2026-07-20" },
+          "location_id": { "type": ["integer", "null"] },
+          "meal_period": { "type": ["string", "null"] },
+          "rating": { "type": ["integer", "null"] },
+          "total_spend": { "type": ["number", "null"] },
+          "party_size": { "type": ["integer", "null"] },
+          "notes": { "type": ["string", "null"] },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "item_name": { "type": "string" },
+                "rating": { "type": ["integer", "null"] },
+                "notes": { "type": ["string", "null"] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

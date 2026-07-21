@@ -1,0 +1,56 @@
+{
+  "name": "restaurant-knowledge-api",
+  "purpose": "Shared restaurant memory and recommendation backend for humans, chat assistants, and future mobile apps.",
+  "preferred_access": {
+    "primary": "OpenAPI over HTTP JSON",
+    "future": ["MCP tool wrapper", "native iOS client", "other AI agent clients"]
+  },
+  "guidance_for_ai_clients": {
+    "principles": [
+      "Prefer querying before guessing.",
+      "Preserve user intent in notes rather than over-normalizing away meaning.",
+      "When uncertain about a restaurant identity or location, store uncertainty explicitly.",
+      "Use PATCH to enrich existing records with guidance fields.",
+      "Use visit logging for time-bound experiences and dish-specific impressions.",
+      "Do not overwrite recommendation history unless the user clearly supersedes it."
+    ],
+    "common_tasks": [
+      {
+        "task": "Find dinner ideas",
+        "request": "GET /api/restaurants?occasion=dinner"
+      },
+      {
+        "task": "Find quick drive-through options",
+        "request": "GET /api/restaurants?drive_through=1&occasion=quick_bite"
+      },
+      {
+        "task": "Find late-night options",
+        "request": "GET /api/restaurants?late_after=23:00&occasion=late_night"
+      },
+      {
+        "task": "Save a new preference or caution note",
+        "request": "PATCH /api/restaurants/{restaurantId}"
+      },
+      {
+        "task": "Log a recent visit or meal impression",
+        "request": "POST /api/restaurants/{restaurantId}/visits"
+      }
+    ],
+    "field_meanings": {
+      "notes": "General durable notes.",
+      "assistant_tips": "Concise advice another AI should surface proactively in conversation.",
+      "recommended_order": "What to suggest ordering again.",
+      "avoid_order_notes": "Things to avoid or watch out for.",
+      "good_for_dinner": "Strong fit for dinner suggestions.",
+      "good_for_late_night": "Useful when filtering for late-night eating.",
+      "good_for_quick_bite": "Useful for convenience-oriented decisions.",
+      "good_for_groups": "Useful when going with friends or larger parties."
+    }
+  },
+  "discovery": {
+    "openapi": "/openapi.json",
+    "meta": "/api/meta",
+    "instructions": "/ai/instructions.json"
+  },
+  "version": "0.1.0"
+}

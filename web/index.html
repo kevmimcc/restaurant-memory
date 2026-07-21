@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Database</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Restaurant Database</h1>
+        <p>Track favorites, places to try, late-night options, and saved dishes.</p>
+      </div>
+      <div class="pill" id="meta-pill">Loading…</div>
+    </header>
+
+    <main class="layout">
+      <section class="panel filters">
+        <h2>Filters</h2>
+        <label>
+          Search
+          <input id="search" type="text" placeholder="burger, Temecula, Porto's…" />
+        </label>
+        <label>
+          Status
+          <select id="status">
+            <option value="">All</option>
+            <option value="liked">Liked</option>
+            <option value="want_to_try">Want to try</option>
+            <option value="unknown">Unknown</option>
+            <option value="archived">Archived</option>
+          </select>
+        </label>
+        <label>
+          Open at or after
+          <select id="late-after">
+            <option value="">Any time</option>
+            <option value="22:00">10:00 PM</option>
+            <option value="23:00">11:00 PM</option>
+            <option value="23:30">11:30 PM</option>
+            <option value="00:00">Midnight</option>
+          </select>
+        </label>
+        <label class="checkbox-row">
+          <input id="wants-hours" type="checkbox" />
+          Still needs hour research
+        </label>
+      </section>
+
+      <section class="panel list-panel">
+        <div class="panel-header">
+          <h2>Restaurants</h2>
+          <span id="result-count" class="muted">0 results</span>
+        </div>
+        <div id="restaurant-list" class="restaurant-list"></div>
+      </section>
+
+      <section class="panel detail-panel">
+        <div id="detail-empty" class="empty-state">
+          Select a restaurant to see details.
+        </div>
+        <div id="detail" class="detail hidden"></div>
+      </section>
+    </main>
+
+    <section class="panel add-panel">
+      <h2>Add a restaurant</h2>
+      <form id="add-form">
+        <div class="form-grid">
+          <label>
+            Name
+            <input name="canonical_name" required />
+          </label>
+          <label>
+            Status
+            <select name="status">
+              <option value="unknown">Unknown</option>
+              <option value="liked">Liked</option>
+              <option value="want_to_try">Want to try</option>
+            </select>
+          </label>
+          <label>
+            Category
+            <input name="category" placeholder="bbq, ramen, burger…" />
+          </label>
+          <label class="full-width">
+            Notes
+            <textarea name="notes" rows="3" placeholder="Anything worth remembering"></textarea>
+          </label>
+        </div>
+        <button type="submit">Add restaurant</button>
+        <span id="add-message" class="muted"></span>
+      </form>
+    </section>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

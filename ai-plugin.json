@@ -1,0 +1,18 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Restaurant Knowledge API",
+  "name_for_model": "restaurant_knowledge",
+  "description_for_human": "Restaurant preferences, recommendations, visit logging, and decision support.",
+  "description_for_model": "Use this API to search restaurant records, retrieve recommendation notes, update restaurant guidance, and log visits or meals.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "http://127.0.0.1:8787/openapi.json",
+    "is_user_authenticated": false
+  },
+  "logo_url": "http://127.0.0.1:8787/favicon.ico",
+  "contact_email": "alfred.runeforge@gmail.com",
+  "legal_info_url": "http://127.0.0.1:8787/"
+}
