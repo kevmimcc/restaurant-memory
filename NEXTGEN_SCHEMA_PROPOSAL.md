@@ -253,14 +253,44 @@ Suggested fields:
 - `good_for_late_night`
 - `good_for_quick_bite`
 - `good_for_groups`
+- `good_for_take_home`
+- `travels_well`
 - `price_value_feeling`
 - `ambience_notes`
+- `external_list_memberships` or normalized related table for things like `google_maps:want_to_go`
+- `discovery_source_summary`
 - `updated_at`
 - `created_at`
 
 Notes:
 - many currently flat restaurant fields should likely move here eventually
 - these are not universal truths; they are user-specific guidance
+
+---
+
+## 8b) user_place_reasons
+
+Optional place-linked reasons, obligations, or incentives to go.
+
+Suggested fields:
+- `id`
+- `user_id`
+- `place_id`
+- `reason_type` (gift_card, store_credit, expiring_reward, social_plan, craving, errand_pairing, other)
+- `title`
+- `notes`
+- `value_remaining`
+- `expiration_date`
+- `estimated_visits_remaining`
+- `urgency`
+- `status` (active, used_up, expired, snoozed)
+- `created_at`
+- `updated_at`
+
+Notes:
+- this should stay separate from pure preference memory
+- a user can like a place, dislike a place, or feel neutral, and still have a practical reason to go there
+- this supports stories like expiring Chipotle money, limited-time credits, coupons, or a plan to take someone somewhere
 
 ---
 
@@ -275,6 +305,7 @@ Suggested fields:
 - `personal_note`
 - `preferred_location_rank`
 - `location_specific_tip`
+- `works_well_for_trip_home`
 - `updated_at`
 
 Notes:
@@ -473,6 +504,26 @@ This could become a major feature:
 
 This is potentially a very strong product surface, not a side note.
 
+## Interview / guided cleanup mode
+
+A future product mode should support guided follow-up questions that improve data quality over time.
+
+Examples:
+- “Was Angelo's on Chapman & Haster the right one?”
+- “Do you remember what time it closes?”
+- “Was Firehouse Italian a restaurant or a sandwich?”
+- “Is this better for taking home or eating immediately?”
+- “Is this a Saturday morning place for you?”
+
+This mode should not be modeled as random chat only.
+It likely wants explicit support for:
+- low-confidence fields
+- outstanding questions / data gaps
+- maybe per-place or per-location cleanup prompts
+- a resolved/unresolved state for important clarifications
+
+The system should use this mode to improve memory quality without blocking in-the-moment usefulness.
+
 ---
 
 ## Query examples this schema should support
@@ -481,11 +532,16 @@ This is potentially a very strong product surface, not a side note.
 - Which of my saved places are open after 11 PM?
 - Which nearby favorites have drive-through?
 - What are the hours confidence levels for these options?
+- Which nearby places came from Google Maps `Want to go` imports?
 
 ### Personal memory queries
 - Where should I eat tonight based on what I usually like?
 - What did I like at Sizzler again?
 - Which location did I prefer for In-N-Out?
+- I’m in this area right now — did I already save anything nearby in Google Maps that I meant to try?
+- I’m leaving work and heading home — what is a good dinner option that gets me closer to home and still travels well?
+- Which places do I have a practical reason to use soon, like expiring credit, rewards, or gift cards?
+- What place should I prioritize this week because something there expires soon?
 
 ### Dish recommendation queries
 - What should I order at Porto's?

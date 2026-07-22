@@ -165,6 +165,23 @@ Implication:
 - not just a minor add-on to restaurant storage
 - personal dish memory + confidence-aware shared dish guidance may become one of the most-used features
 
+### 10) Google Maps should remain a companion, not be replaced
+
+Kevin wants to keep using Google Maps for map-native saving and discovery, especially the `Want to go` flag, while also importing that context into this system.
+He also wants future awareness of when he happens to be near places he saved there.
+
+Implication:
+- Treat Google Maps as a **companion source and interface**, not something this product needs to replace.
+- Imported Google Maps places should keep source metadata and map links.
+- The product should support a distinction between:
+  - `saved in Google Maps / want to go`
+  - `personal restaurant memory inside this app`
+- Location/proximity awareness is strategically important, but should be used with judgment rather than noisy alerting.
+- Nearby awareness should eventually support prompts like:
+  - places I already like near here
+  - places I flagged in Google Maps and still want to try near here
+- Design future schema and ingestion paths so Google-sourced places can coexist cleanly with conversationally added places and later sync/import workflows.
+
 ---
 
 ## Current Architecture
